@@ -1,11 +1,11 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Sans:wght@400..700&family=DM+Mono:wght@400;500&display=swap">
 <meta charset="utf-8">
-<title>She Moves First · Halloween Edition · 31.10.2026 · Basement Amsterdam</title>
-<meta name="description" content="She Moves First: a Latin house, Afrohouse, Tech house and Reggaeton club night in Amsterdam. Next date: Halloween Edition, Saturday 31 October 2026 at Basement, Leidseplein 19.">
-<meta property="og:title" content="She Moves First · Halloween Edition · 31.10.2026">
-<meta property="og:description" content="Latin house · Afrohouse · Tech house · Reggaeton. Basement Amsterdam, Leidseplein 19. +18.">
-<meta property="og:image" content="https://shemovesfirst.eu/halloween-16x9.jpg">
+<title>She Moves First · December Edition · 19.12.2026 · Basement Amsterdam</title>
+<meta name="description" content="She Moves First: an Afrohouse, Latin house, Brasilian house and tech house club night in Amsterdam. Next date: Saturday 19 December 2026 at Basement, Leidseplein 19.">
+<meta property="og:title" content="She Moves First · December Edition · 19.12.2026">
+<meta property="og:description" content="Afrohouse · Latin house · Brasilian house · Tech house. Basement Amsterdam, Leidseplein 19. +18.">
+<meta property="og:image" content="https://shemovesfirst.eu/hero-19-12-16x9.jpg">
 <meta property="og:type" content="website">
 <link rel="alternate" hreflang="en" href="https://shemovesfirst.eu/">
 <link rel="alternate" hreflang="nl" href="https://shemovesfirst.eu/nl.html">
@@ -75,7 +75,7 @@
 #noche .bgv{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;opacity:.55;filter:saturate(1.1)}
 #noche::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,7,10,.92),rgba(8,7,10,.55) 40%,rgba(8,7,10,.9))}
 #noche .pillar{background:rgba(15,13,19,.78);backdrop-filter:blur(4px)}
-@media (prefers-reduced-motion:reduce){.cue video{display:none}#noche .bgv{display:none}.cue{background:url(cue-poster.jpg) center/cover}}
+@media (prefers-reduced-motion:reduce){.cue video{display:none}#noche .bgv{display:none}.cue{background:url(hero-19-12-16x9.jpg) center/cover}}
 .lang-btn{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--white);border:1px solid var(--line);padding:11px 14px;border-radius:100px;transition:border-color .16s,color .16s}
 .lang-btn:hover{border-color:var(--pink);color:var(--pink)}
 .lang-btn b{font-weight:500;color:var(--pink)}
@@ -89,51 +89,40 @@
   </div>
 </header>
 <section class="cue" id="top" aria-label="She Moves First">
-  <div class="slide on" data-slide="0"><a href="halloween-16x9.jpg" target="_blank" rel="noopener"><img src="halloween-16x9.jpg" width="1800" height="1013" alt="She Moves First · Halloween Edition · 31.10.2026 · Basement Amsterdam · KXAZANOVA, JHON BARRERA, DIEGO ALVIAREZ" fetchpriority="high"></a></div>
-  <div class="slide" data-slide="1"><video muted playsinline preload="metadata" poster="promo-poster.jpg" id="promovideo"><source src="promo-20s.mp4" type="video/mp4"></video></div>
-  <div class="slide" data-slide="2"><video muted loop playsinline preload="metadata" poster="cue-poster.jpg" id="cuevideo"><source src="cue-21x9.mp4" type="video/mp4"></video></div>
-  <div class="dots" role="tablist" aria-label="Slides"><button type="button" aria-current="true" aria-label="Flyer"></button><button type="button" aria-label="Aftermovie"></button><button type="button" aria-label="Logo"></button></div>
+  <div class="slide on" data-slide="0"><a href="hero-19-12-16x9.jpg" target="_blank" rel="noopener"><img src="hero-19-12-16x9.jpg" width="1920" height="1080" alt="She Moves First · 19.12.2026 · Basement Amsterdam · KXAZANOVA, DIEGO ALVIAREZ, JHON BARRERA" fetchpriority="high"></a></div>
   <div class="cue-text">
-    <p><b>Next date</b> · Sat 31.10.2026 · Basement Amsterdam</p>
+    <p><b>Next date</b> · Sat 19.12.2026 · Basement Amsterdam</p>
     <a class="btn" href="https://www.fourvenues.com/dale-reggaeton/P01Y" target="_blank" rel="noopener">Tickets</a>
   </div>
 </section>
-<script>(function(){var v=document.getElementById('cuevideo'),pv=document.getElementById('promovideo');if(window.innerWidth<760){v.querySelector('source').src='cue-16x9.mp4';v.load();}
-var cue=document.querySelector('.cue'),slides=[].slice.call(document.querySelectorAll('.cue .slide')),dots=[].slice.call(document.querySelectorAll('.cue .dots button')),i=0,t,dur=[7000,21000,10000];
-function show(n){i=(n+slides.length)%slides.length;cue.classList.toggle('cue--video',i>0);slides.forEach(function(s,k){s.classList.toggle('on',k===i);var vid=s.querySelector('video');if(vid){if(k===i){vid.currentTime=0;vid.play&&vid.play().catch(function(){})}else{vid.pause&&vid.pause()}}});dots.forEach(function(d,k){d.setAttribute('aria-current',k===i?'true':'false')})}
-function arm(){clearTimeout(t);t=setTimeout(function(){show(i+1);arm()},dur[i])}
-pv.addEventListener('ended',function(){if(i===1){show(2);arm()}});
-dots.forEach(function(d,k){d.addEventListener('click',function(){show(k);arm()})});
-var x0=null;cue.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});cue.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){show(i+(dx<0?1:-1));arm()}x0=null});
-arm();})();</script>
 <section id="hero" class="hero">
   <div class="wrap">
     <div>
       <p class="kicker"><span class="dot"></span>She Moves First · Amsterdam</p>
-      <h1>Halloween<br><em>Edition</em></h1>
-      <p class="datebig">Saturday <span>31.10.2026</span> · 22:00 – 04:00 · Leidseplein 19</p>
-      <p class="tag">Latin house, Afrohouse, Tech house and Reggaeton in one night. With <strong>KXAZANOVA</strong>, <strong>JHON BARRERA</strong>, <strong>DIEGO ALVIAREZ</strong> and more. Costumes encouraged.</p>
+      <h1>December<br><em>Edition</em></h1>
+      <p class="datebig">Saturday <span>19.12.2026</span> · 22:00 – 04:00 · Leidseplein 19</p>
+      <p class="tag">Afrohouse, Latin house, Brasilian house and tech house in one night. With <strong>KXAZANOVA</strong>, <strong>DIEGO ALVIAREZ</strong>, <strong>JHON BARRERA</strong> and more.</p>
       <div class="hero-meta">
         <span class="chip">+18</span>
         <span class="chip">Latin house</span>
         <span class="chip">Afrohouse</span>
         <span class="chip">Tech house</span>
-        <span class="chip">Reggaeton</span>
+        <span class="chip">Brasilian house</span>
       </div>
       <div class="cta">
-        <a class="btn" href="https://www.fourvenues.com/dale-reggaeton/P01Y" target="_blank" rel="noopener">Tickets · 31 Oct</a>
+        <a class="btn" href="https://www.fourvenues.com/dale-reggaeton/P01Y" target="_blank" rel="noopener">Tickets · 19 Dec</a>
         <a class="btn btn--ghost" href="https://www.instagram.com/shemovesfirst/" target="_blank" rel="noopener">@shemovesfirst</a>
       </div>
     </div>
     <div class="poster-wrap">
-      <a href="halloween-31-10-2026.jpg?v=2" target="_blank" rel="noopener"><img class="poster" src="halloween-31-10-2026.jpg?v=2" width="1100" height="1375" alt="She Moves First · Halloween Edition · 31.10.2026 · Basement Amsterdam" fetchpriority="high"></a>
+      <a href="flyer-19-12-2026.jpg" target="_blank" rel="noopener"><img class="poster" src="flyer-19-12-2026.jpg" width="1575" height="1969" alt="She Moves First · December Edition · 19.12.2026 · Basement Amsterdam · KXAZANOVA, DIEGO ALVIAREZ, JHON BARRERA" fetchpriority="high"></a>
     </div>
   </div>
 </section>
 <div class="ticker" aria-hidden="true">
   <div class="ticker-track">
-    <span>She moves first</span><span class="sep">/</span><span>Halloween Edition</span><span class="sep">/</span><span>31.10.2026</span><span class="sep">/</span><span>Basement Amsterdam</span><span class="sep">/</span><span>Latin house</span><span class="sep">/</span><span>Afrohouse</span><span class="sep">/</span><span>Tech house</span><span class="sep">/</span><span>Reggaeton</span><span class="sep">/</span>
-    <span>She moves first</span><span class="sep">/</span><span>Halloween Edition</span><span class="sep">/</span><span>31.10.2026</span><span class="sep">/</span><span>Basement Amsterdam</span><span class="sep">/</span><span>Latin house</span><span class="sep">/</span><span>Afrohouse</span><span class="sep">/</span><span>Tech house</span><span class="sep">/</span><span>Reggaeton</span><span class="sep">/</span>
+    <span>She moves first</span><span class="sep">/</span><span>December Edition</span><span class="sep">/</span><span>19.12.2026</span><span class="sep">/</span><span>Basement Amsterdam</span><span class="sep">/</span><span>Latin house</span><span class="sep">/</span><span>Afrohouse</span><span class="sep">/</span><span>Tech house</span><span class="sep">/</span><span>Brasilian house</span><span class="sep">/</span>
+    <span>She moves first</span><span class="sep">/</span><span>December Edition</span><span class="sep">/</span><span>19.12.2026</span><span class="sep">/</span><span>Basement Amsterdam</span><span class="sep">/</span><span>Latin house</span><span class="sep">/</span><span>Afrohouse</span><span class="sep">/</span><span>Tech house</span><span class="sep">/</span><span>Brasilian house</span><span class="sep">/</span>
   </div>
 </div>
 <section class="section" id="agenda">
@@ -144,12 +133,20 @@ arm();})();</script>
     </div>
     <div class="dates">
       <article class="date date--next">
-        <div class="when"><b>31</b><span>Oct · Sat</span></div>
+        <div class="when"><b>19</b><span>Dec · Sat</span></div>
         <div>
-          <h3>Halloween <em>Edition</em></h3>
-          <p>Basement Amsterdam · Leidseplein 19, 1017 PS · +18<br>Latin house · Afrohouse · Tech house · Reggaeton<br>KXAZANOVA · JHON BARRERA · DIEGO ALVIAREZ · and many more</p>
+          <h3>December <em>Edition</em></h3>
+          <p>Basement Amsterdam · Leidseplein 19, 1017 PS · +18<br>Afrohouse · Latin house · Brasilian house · Tech house<br>KXAZANOVA · DIEGO ALVIAREZ · JHON BARRERA · and many more</p>
         </div>
         <div class="act"><a class="btn" href="https://www.fourvenues.com/dale-reggaeton/P01Y" target="_blank" rel="noopener">Tickets</a><span class="state">Next date</span></div>
+      </article>
+      <article class="date">
+        <div class="when"><b>23</b><span>Jan · Sat</span></div>
+        <div>
+          <h3>January <em>Edition</em></h3>
+          <p>Basement Amsterdam · Leidseplein 19, 1017 PS · +18<br>Afrohouse · Latin house · Brasilian house · Tech house<br>Line-up announced soon</p>
+        </div>
+        <div class="act"><span class="state">Save the date</span></div>
       </article>
     </div>
     <p class="note">
@@ -160,12 +157,12 @@ arm();})();</script>
 </section>
 <section class="section" id="lineup">
   <div class="wrap">
-    <p class="eyebrow">Line-up · Halloween Edition</p>
+    <p class="eyebrow">Line-up · December Edition</p>
     <h2>The <em>DJs</em></h2>
     <div class="lineup">
       <div class="dj"><i>Resident</i><b>KXAZANOVA</b><p>Latin house · Afrohouse · Tech house. The She Moves First resident.</p><a href="https://www.instagram.com/kxazanova/" target="_blank" rel="noopener">@kxazanova</a></div>
+      <div class="dj"><i>Guest</i><b>DIEGO ALVIAREZ</b><p>Latin house and Brasilian house grooves.</p></div>
       <div class="dj"><i>Guest</i><b>JHON BARRERA</b><p>Afro-latin and tech house.</p><a href="https://www.instagram.com/jhon_barrera_dj/" target="_blank" rel="noopener">@jhon_barrera_dj</a></div>
-      <div class="dj"><i>Guest</i><b>DIEGO ALVIAREZ</b><p>Latin house and reggaeton. First time at She Moves First.</p></div>
       <div class="dj dj--more"><i>And more</i><b>And many more…</b><p>New names on <a href="https://www.instagram.com/shemovesfirst/" target="_blank" rel="noopener" style="display:inline;margin:0;border:0;font:inherit;letter-spacing:0;text-transform:none;color:var(--pink)">@shemovesfirst</a>.</p></div>
     </div>
   </div>
@@ -180,7 +177,7 @@ arm();})();</script>
       <div class="pillar"><i>01</i><b>Latin house</b><p>Caribbean rhythm inside a 4/4. The sound that brings Amsterdam's mixed crowd together.</p></div>
       <div class="pillar"><i>02</i><b>Afrohouse</b><p>Tribal percussion, deep bass and vocals. From Ibiza and Tulum to the European circuit.</p></div>
       <div class="pillar"><i>03</i><b>Tech house</b><p>Dry, direct groove to hold the floor in the peak hours.</p></div>
-      <div class="pillar"><i>04</i><b>Reggaeton</b><p>The anthems everyone sings, at exactly the right moment of the night.</p></div>
+      <div class="pillar"><i>04</i><b>Brasilian house</b><p>Samba-house and Brazilian bass — warm, bouncy percussion built for the floor.</p></div>
     </div>
   </div>
 </section>
@@ -202,9 +199,9 @@ arm();})();</script>
     <h2>What you need <em>to know</em></h2>
     <dl class="info">
       <div><dt>Venue</dt><dd>Basement Amsterdam<small>Leidseplein 19, 1017 PS · <a href="https://maps.google.com/?q=Basement+Leidseplein+19+Amsterdam" target="_blank" rel="noopener">Directions</a></small></dd></div>
-      <div><dt>Date</dt><dd>Sat 31 Oct 2026<small>Halloween Edition · 22:00 – 04:00</small></dd></div>
-      <div><dt>Tickets</dt><dd>Fourvenues<small>Early Bird €10 until Fri 30 Oct · Door €15 · Ladies in Halloween costume free until 01:00 (limited)</small></dd></div>
-      <div><dt>Entry</dt><dd>+18<small>Valid ID required. Costumes encouraged.</small></dd></div>
+      <div><dt>Date</dt><dd>Sat 19 Dec 2026<small>December Edition · 22:00 – 04:00</small></dd></div>
+      <div><dt>Tickets</dt><dd>Fourvenues<small>Early Bird €10 · Door €15 · Tickets at shemovesfirst.eu</small></dd></div>
+      <div><dt>Entry</dt><dd>+18<small>Valid ID required.</small></dd></div>
     </dl>
   </div>
 </section>
