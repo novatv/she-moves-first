@@ -384,6 +384,11 @@ footer{border-top-color:rgba(255,255,255,.08)}
 </script>
 <script id="gl-js">
 (function(){var API="https://script.google.com/macros/s/AKfycbxdINsl_jki9W-S4Poqc4QwKYZePbRM4VitIfh5ojUYjz_Jb1cX12OHZ9Lg0VIiARRqLQ/exec",KEY="2026-12-19 Basement Amsterdam",T={"send": "Get on the list", "sending": "Sending…", "ok": "You are on the list. Your QR code:", "wait": "Request sent. Once you are approved, your QR code shows up here:", "err": "Something went wrong. Try again in a minute.", "no": {"repetido": "That contact is already signed up. If you lost your code, message us on Instagram.", "completa": "The list is full. You can still buy a ticket.", "cerrada": "The list is closed. You can still buy a ticket.", "datos": "Check your name and contact and try again."}},d=document,gl=d.getElementById('gl'),f=d.getElementById('gl-form'),msg=gl.querySelector('.gl-msg'),code=gl.querySelector('.gl-code'),tix=gl.querySelector('.gl-tix'),btn=f.querySelector('[type=submit]');
+/* gl-auto: la fiesta se elige sola = la próxima «She Moves First» publicada en la agenda */
+fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({pub:'events'})}).then(function(r){return r.json()}).then(function(j){
+ var now=Date.now(),ev=(j.events||[]).filter(function(e){return /she moves first/i.test(e.title)&&e.state==='publicada'&&new Date(e.end+'+01:00').getTime()>now}).sort(function(a,b){return a.start<b.start?-1:1})[0];
+ if(!ev)return;KEY=ev.key;var dt=new Date(ev.start+'+01:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'Europe/Amsterdam'}).replace(/[.,]/g,'');
+ gl.querySelector('.sub').textContent=dt+' · '+ev.place}).catch(function(){});
 function show(m,bad,ref,sold){msg.textContent=m;msg.classList.toggle('err',!!bad);code.hidden=!ref;if(ref)code.href='https://novatv.github.io/eventos/#t='+ref;tix.hidden=!sold;gl.classList.add('sent')}
 function open(e){if(e)e.preventDefault();gl.classList.remove('sent');if(gl.showModal)gl.showModal();else gl.setAttribute('open','')}
 [].forEach.call(d.querySelectorAll('[data-gl]'),function(a){a.addEventListener('click',open)});
