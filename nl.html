@@ -176,6 +176,32 @@ footer{border-top-color:rgba(255,255,255,.08)}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;filter:none;transition:none}.hero .bgv{display:none}.hero{background:url(noche-poster.jpg) center/cover}.scrollcue,.dot{animation:none}.btn::before{display:none}}
 </style>
+
+<style id="gl-css">
+.gl{width:min(460px,calc(100vw - 28px));padding:0;border:1px solid rgba(255,255,255,.14);border-radius:24px;background:rgba(16,13,20,.92);color:#fff;backdrop-filter:blur(22px) saturate(1.4);-webkit-backdrop-filter:blur(22px) saturate(1.4);box-shadow:0 40px 120px -20px #000,var(--glow)}
+.gl::backdrop{background:rgba(4,3,6,.72);backdrop-filter:blur(6px)}
+.gl[open]{animation:glin .5s var(--ease)}
+@keyframes glin{from{opacity:0;transform:translateY(24px) scale(.97)}}
+.gl form,.gl .gl-done{padding:30px 26px 26px}
+.gl h3{margin:0 0 6px;font-family:var(--display);font-variation-settings:var(--cond);font-weight:900;font-size:38px;line-height:.9;text-transform:uppercase}
+.gl h3 em{font-style:normal;color:var(--pink)}
+.gl .sub{margin:0 0 20px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.gl label{display:block;margin:0 0 14px;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.gl input,.gl select{display:block;width:100%;margin-top:7px;padding:14px 15px;border:1px solid rgba(255,255,255,.16);border-radius:14px;background:rgba(255,255,255,.05);color:#fff;font:500 16px var(--sans,inherit);letter-spacing:0;text-transform:none;transition:border-color .3s,box-shadow .3s}
+.gl select option{color:#000}
+.gl input:focus,.gl select:focus{outline:0;border-color:var(--pink);box-shadow:0 0 0 4px rgba(224,18,47,.22)}
+.gl .hp{position:absolute;left:-9999px}
+.gl .btn{width:100%;justify-content:center;text-align:center;border:0;cursor:pointer;margin-top:6px}
+.gl .btn[disabled]{opacity:.6;pointer-events:none}
+.gl .small{margin:14px 0 0;font-size:12.5px;line-height:1.5;color:var(--muted)}
+.gl .gl-x{position:absolute;right:14px;top:14px;width:36px;height:36px;border:1px solid rgba(255,255,255,.16);border-radius:50%;background:transparent;color:#fff;font:400 20px/1 Arial,sans-serif;cursor:pointer;transition:background .3s,transform .4s var(--ease)}
+.gl .gl-x:hover{background:rgba(255,255,255,.1);transform:rotate(90deg)}
+.gl .gl-done{display:none}.gl.sent form{display:none}.gl.sent .gl-done{display:block}
+.gl .gl-msg{margin:0 0 18px;font-size:16px;line-height:1.5}
+.gl .gl-msg.err{color:#ff8a98}
+.mbar .mb-btns{display:flex;gap:6px}
+.mbar .btn--ghost{padding:12px 16px;font-size:13px}
+</style>
 </head><body>
 <div class="progress" aria-hidden="true"></div>
 <header class="top">
@@ -204,7 +230,7 @@ footer{border-top-color:rgba(255,255,255,.08)}
       <div class="cd" aria-hidden="true"><div><b>00</b><span>Dagen</span></div><div><b>00</b><span>Uur</span></div><div><b>00</b><span>Min</span></div><div><b>00</b><span>Sec</span></div></div>
       <div class="cta">
         <a class="btn" href="https://www.fourvenues.com/dale-reggaeton/W3TV" target="_blank" rel="noopener">Tickets · 19 dec</a>
-        <a class="btn btn--ghost" href="https://www.instagram.com/shemovesfirst/" target="_blank" rel="noopener">@shemovesfirst</a>
+        <a class="btn btn--ghost" href="#guestlist" data-gl>Gastenlijst</a>
       </div>
     </div>
     <div class="poster-wrap">
@@ -321,7 +347,15 @@ footer{border-top-color:rgba(255,255,255,.08)}
     </div>
   </div>
 </footer>
-<div class="mbar"><p><b>Za 19.12</b>Basement Amsterdam</p><a class="btn" href="https://www.fourvenues.com/dale-reggaeton/W3TV" target="_blank" rel="noopener">Tickets</a></div>
+<dialog class="gl" id="gl" aria-labelledby="gl-h"><button class="gl-x" type="button" aria-label="Close">×</button>
+<form id="gl-form"><h3 id="gl-h">Gasten<em>lijst</em></h3><p class="sub">Za 19 dec · Basement Amsterdam</p>
+<label>Naam<input name="name" required maxlength="60" autocomplete="name"></label>
+<label>Aantal personen<select name="people"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label>WhatsApp of Instagram<input name="contact" required minlength="3" maxlength="80" autocomplete="tel"></label>
+<input class="hp" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Zet me op de lijst</button><p class="small">Je aanvraag gaat naar het team. Na goedkeuring krijg je een QR-code voor de deur.</p></form>
+<div class="gl-done"><h3>Gasten<em>lijst</em></h3><p class="gl-msg" role="status"></p><a class="btn gl-code" target="_blank" rel="noopener" hidden>Bekijk mijn code</a><button class="btn btn--ghost gl-again" type="button">Nog iemand aanmelden</button><a class="btn btn--ghost gl-tix" href="https://www.fourvenues.com/dale-reggaeton/W3TV" target="_blank" rel="noopener" hidden>Koop liever een ticket</a></div></dialog>
+<div class="mbar"><p><b>Za 19.12</b>Basement Amsterdam</p><span class="mb-btns"><a class="btn btn--ghost" href="#guestlist" data-gl>Gastenlijst</a><a class="btn" href="https://www.fourvenues.com/dale-reggaeton/W3TV" target="_blank" rel="noopener">Tickets</a></span></div>
 <script id="polish-js">
 (function(){
  var d=document,top=d.querySelector('.top'),bar=d.querySelector('.progress'),mbar=d.querySelector('.mbar'),bgv=d.querySelector('.hero .bgv'),hero=d.querySelector('.hero');
@@ -348,4 +382,19 @@ footer{border-top-color:rgba(255,255,255,.08)}
  if('IntersectionObserver' in window){var vo=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.05});[].forEach.call(d.querySelectorAll('video'),function(v){vo.observe(v)})}
 })();
 </script>
-</body></html>
+<script id="gl-js">
+(function(){var API="https://script.google.com/macros/s/AKfycbxdINsl_jki9W-S4Poqc4QwKYZePbRM4VitIfh5ojUYjz_Jb1cX12OHZ9Lg0VIiARRqLQ/exec",KEY="2026-12-19 Basement Amsterdam",T={"send": "Zet me op de lijst", "sending": "Versturen…", "ok": "Je staat op de lijst. Je QR-code:", "wait": "Aanvraag verstuurd. Na goedkeuring vind je je QR-code hier:", "err": "Er ging iets mis. Probeer het zo nog eens.", "no": {"repetido": "Dit contact staat al op de lijst. Code kwijt? Stuur ons een bericht op Instagram.", "completa": "De lijst is vol. Je kunt nog een ticket kopen.", "cerrada": "De lijst is gesloten. Je kunt nog een ticket kopen.", "datos": "Controleer je naam en contact en probeer opnieuw."}},d=document,gl=d.getElementById('gl'),f=d.getElementById('gl-form'),msg=gl.querySelector('.gl-msg'),code=gl.querySelector('.gl-code'),tix=gl.querySelector('.gl-tix'),btn=f.querySelector('[type=submit]');
+function show(m,bad,ref,sold){msg.textContent=m;msg.classList.toggle('err',!!bad);code.hidden=!ref;if(ref)code.href='https://novatv.github.io/eventos/#t='+ref;tix.hidden=!sold;gl.classList.add('sent')}
+function open(e){if(e)e.preventDefault();gl.classList.remove('sent');if(gl.showModal)gl.showModal();else gl.setAttribute('open','')}
+[].forEach.call(d.querySelectorAll('[data-gl]'),function(a){a.addEventListener('click',open)});
+function h(){if(location.hash==='#guestlist')open()}h();addEventListener('hashchange',h);
+gl.querySelector('.gl-x').addEventListener('click',function(){gl.close()});
+gl.addEventListener('click',function(e){if(e.target===gl)gl.close()});
+gl.querySelector('.gl-again').addEventListener('click',function(){gl.classList.remove('sent')});
+f.addEventListener('submit',function(e){e.preventDefault();var v=new FormData(f);btn.disabled=true;btn.textContent=T.sending;
+ fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({event:KEY,name:v.get('name'),people:parseInt(v.get('people'),10),contact:v.get('contact'),web:v.get('web')})})
+ .then(function(r){return r.json()}).then(function(j){if(!j.ok){if(T.no[j.error])return show(T.no[j.error],true,null,j.error!=='datos'&&j.error!=='repetido');throw 0}
+  f.reset();if(j.pending)show(T.wait,false,j.ref);else show(T.ok,false,j.code)})
+ .catch(function(){show(T.err,true)}).then(function(){btn.disabled=false;btn.textContent=T.send})});
+})();
+</script></body></html>
