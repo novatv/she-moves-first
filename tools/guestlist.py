@@ -62,7 +62,7 @@ def run(path,nl):
     dlg=dlg.replace('__O__',opts).replace('__TK__',tk)
     js='''<script id="gl-js">
 (function(){var API=%s,KEY=%s,T=%s,d=document,gl=d.getElementById('gl'),f=d.getElementById('gl-form'),msg=gl.querySelector('.gl-msg'),code=gl.querySelector('.gl-code'),tix=gl.querySelector('.gl-tix'),btn=f.querySelector('[type=submit]');
-function show(m,bad,ref,sold){msg.textContent=m;msg.classList.toggle('err',!!bad);code.hidden=!ref;if(ref)code.href='https://novatv.github.io/eventos/#t='+ref;tix.hidden=!sold;gl.classList.add('sent')}
+function show(m,bad,ref,sold){msg.textContent=m;msg.classList.toggle('err',!!bad);code.hidden=!ref;if(ref)code.href='https://fiestayperreo.nl/#t='+ref;tix.hidden=!sold;gl.classList.add('sent')}
 function open(e){if(e)e.preventDefault();gl.classList.remove('sent');if(gl.showModal)gl.showModal();else gl.setAttribute('open','')}
 [].forEach.call(d.querySelectorAll('[data-gl]'),function(a){a.addEventListener('click',open)});
 function h(){if(location.hash==='#guestlist')open()}h();addEventListener('hashchange',h);
