@@ -263,6 +263,15 @@ footer{border-top-color:rgba(255,255,255,.08)}
 .hero .cta,.hero .chips,.hero .tags,.hero .genres{justify-content:center}
 .hero .tag{margin-inline:auto}
 </style>
+<style>
+.hero{background:radial-gradient(60% 45% at 50% 38%,#5a0410 0,#24020a 55%,#0b0204 100%)}
+.hero .bgv{inset:auto 0 0 0!important;top:auto!important;height:auto!important;width:100%!important;object-fit:fill!important;animation:none!important;transform:none!important;filter:none!important}
+@media (max-width:760px){.hero .bgv{width:200%!important;max-width:none;left:-50%!important}}
+</style>
+<style>
+.hero .veil{background:linear-gradient(0deg,#08070A 0,transparent 9%)!important}
+.hero .hero-meta{justify-content:center!important;margin-inline:auto}
+</style>
 </head><body>
 <div class="progress" aria-hidden="true"></div>
 <header class="top">
@@ -274,7 +283,7 @@ footer{border-top-color:rgba(255,255,255,.08)}
   </div>
 </header>
 <section id="top" class="hero">
-  <img class="bgv" src="fondo-tacones.jpg" alt="" aria-hidden="true">
+  <img class="bgv" src="tacones-base.webp" alt="" aria-hidden="true">
   <div class="veil" aria-hidden="true"></div>
   <div class="fx" aria-hidden="true"><i class="s1"></i><i class="s2"></i><i class="s3"></i><img class="f1" src="tacon.webp" alt=""><img class="f2" src="tacon.webp" alt=""><img class="f3" src="tacon.webp" alt=""><img class="f4" src="tacon.webp" alt=""></div>
   <div class="rain" aria-hidden="true"><img src="tacon.webp" alt="" style="left:92%;width:42px;animation-duration:7.4s;animation-delay:-0.4s;--r0:28deg;--r1:-172deg;opacity:0.80"><img src="tacon.webp" alt="" style="left:57%;width:45px;animation-duration:10.5s;animation-delay:-2.2s;--r0:-29deg;--r1:2deg;opacity:0.82;scale:-1 1"><img src="tacon.webp" alt="" style="left:8%;width:48px;animation-duration:5.5s;animation-delay:-2.4s;--r0:32deg;--r1:-157deg;opacity:0.85"><img src="tacon.webp" alt="" style="left:62%;width:36px;animation-duration:8.5s;animation-delay:-0.5s;--r0:34deg;--r1:-17deg;opacity:0.75;scale:-1 1"><img src="tacon.webp" alt="" style="left:95%;width:25px;animation-duration:5.3s;animation-delay:-4.5s;--r0:-3deg;--r1:-6deg;opacity:0.66"><img src="tacon.webp" alt="" style="left:53%;width:31px;animation-duration:8.4s;animation-delay:-4.7s;--r0:-17deg;--r1:-168deg;opacity:0.71;scale:-1 1"><img src="tacon.webp" alt="" style="left:62%;width:58px;animation-duration:7.2s;animation-delay:-4.0s;--r0:-32deg;--r1:68deg;opacity:0.93"><img src="tacon.webp" alt="" style="left:60%;width:25px;animation-duration:8.0s;animation-delay:-4.2s;--r0:0deg;--r1:18deg;opacity:0.66;scale:-1 1"><img src="tacon.webp" alt="" style="left:36%;width:51px;animation-duration:6.5s;animation-delay:-1.2s;--r0:-9deg;--r1:-179deg;opacity:0.88"><img src="tacon.webp" alt="" style="left:30%;width:58px;animation-duration:8.0s;animation-delay:-2.7s;--r0:17deg;--r1:-73deg;opacity:0.93;scale:-1 1"><img src="tacon.webp" alt="" style="left:12%;width:26px;animation-duration:7.5s;animation-delay:-5.7s;--r0:-21deg;--r1:30deg;opacity:0.67"><img src="tacon.webp" alt="" style="left:5%;width:48px;animation-duration:9.0s;animation-delay:-6.9s;--r0:33deg;--r1:184deg;opacity:0.85;scale:-1 1"><img src="tacon.webp" alt="" style="left:34%;width:42px;animation-duration:7.1s;animation-delay:-3.5s;--r0:18deg;--r1:-185deg;opacity:0.80"><img src="tacon.webp" alt="" style="left:92%;width:27px;animation-duration:7.8s;animation-delay:-5.2s;--r0:-33deg;--r1:154deg;opacity:0.68;scale:-1 1"><img src="tacon.webp" alt="" style="left:63%;width:41px;animation-duration:11.0s;animation-delay:-9.0s;--r0:-4deg;--r1:146deg;opacity:0.79"><img src="tacon.webp" alt="" style="left:86%;width:46px;animation-duration:7.1s;animation-delay:-6.7s;--r0:5deg;--r1:-134deg;opacity:0.83;scale:-1 1"><img src="tacon.webp" alt="" style="left:48%;width:29px;animation-duration:6.3s;animation-delay:-1.8s;--r0:-9deg;--r1:-17deg;opacity:0.69"><img src="tacon.webp" alt="" style="left:89%;width:47px;animation-duration:8.0s;animation-delay:-1.3s;--r0:11deg;--r1:61deg;opacity:0.84;scale:-1 1"></div>
@@ -416,7 +425,7 @@ footer{border-top-color:rgba(255,255,255,.08)}
   top.classList.toggle('is-stuck',y>40);
   bar.style.transform='scaleX('+(h>0?y/h:0)+')';
   if(mbar)mbar.classList.toggle('show',y>innerHeight*.55&&y<h-140);
-  if(bgv&&!rm&&y<innerHeight*1.2)bgv.style.transform='translate3d(0,'+(y*.18)+'px,0) scale('+(1+y/6000)+')';
+  if(false&&y<innerHeight*1.2)bgv.style.transform='translate3d(0,'+(y*.18)+'px,0) scale('+(1+y/6000)+')';
   tick=false;
  }
  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
