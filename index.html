@@ -4,7 +4,7 @@
 <meta name="description" content="She Moves First: an Afro house, Latin house and Tech house club night in Amsterdam. Next date: Saturday 23 January 2027. Ladies free all night at Basement, Leidseplein 19.">
 <meta property="og:title" content="She Moves First · January Edition · 23.01.2027">
 <meta property="og:description" content="Afro house · Latin house · Tech house. Basement Amsterdam, Leidseplein 19. +18.">
-<meta property="og:image" content="https://shemovesfirst.eu/og-23-01-2027.jpg">
+<meta property="og:image" content="https://shemovesfirst.eu/og-23-01-2027-rojo.jpg">
 <meta property="og:type" content="website">
 <link rel="alternate" hreflang="en" href="https://shemovesfirst.eu/">
 <link rel="alternate" hreflang="nl" href="https://shemovesfirst.eu/nl.html">
@@ -203,6 +203,59 @@ footer{border-top-color:rgba(255,255,255,.08)}
 .mbar .btn--ghost{padding:12px 16px;font-size:13px}
 </style>
 <style>.logo-h .smf-logo{display:block;height:52px;width:auto}.smf-logo{max-width:100%}</style>
+<style>
+.hero .bgv{object-fit:cover;object-position:50% 100%;width:100%;height:100%}
+.hero .veil{background:linear-gradient(90deg,rgba(8,7,10,.62),rgba(8,7,10,.2) 60%,rgba(8,7,10,.05)),linear-gradient(0deg,#08070A 0,transparent 22%)}
+.hero h1 .hero-logo{display:block;width:min(560px,100%);height:auto;filter:drop-shadow(0 16px 30px rgba(0,0,0,.55))}
+.hero .poster-wrap{max-width:460px}
+.hero .walker{display:block;width:100%;height:auto;transform-origin:50% 100%;animation:smf-walk 3.6s ease-in-out infinite;filter:drop-shadow(0 30px 34px rgba(0,0,0,.6))}
+@keyframes smf-walk{0%,100%{transform:translate(0,0) rotate(-1.4deg)}25%{transform:translate(6px,-12px) rotate(0)}50%{transform:translate(12px,0) rotate(1.4deg)}75%{transform:translate(6px,-12px) rotate(0)}}
+@media (prefers-reduced-motion:reduce){.hero .walker{animation:none}}
+@media (max-width:760px){.hero .poster-wrap{max-width:300px;justify-self:center}}
+</style>
+<style>
+.hero{overflow:hidden}
+.rain{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.rain img{position:absolute;top:-90px;height:auto;animation:smf-rain linear infinite}
+.hero .wrap{position:relative;z-index:2;grid-template-columns:1fr 1fr}
+@keyframes smf-rain{from{transform:translateY(-80px) rotate(var(--r0))}to{transform:translateY(calc(100vh + 260px)) rotate(var(--r1))}}
+.hero .bgv{animation:smf-bg 14s ease-in-out infinite alternate}
+@keyframes smf-bg{from{scale:1}to{scale:1.1}}
+.hero .poster-wrap{max-width:600px}
+.hero .walker{filter:drop-shadow(0 0 22px rgba(255,190,190,.35)) drop-shadow(0 30px 34px rgba(0,0,0,.6))}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .poster-wrap{max-width:340px}}
+@media (prefers-reduced-motion:reduce){.rain{display:none}.hero .bgv{animation:none}}
+</style>
+<style>
+.fx{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.fx i{position:absolute;width:70vw;height:55vh;border-radius:50%;background:radial-gradient(closest-side,rgba(255,70,80,.55),rgba(200,20,40,.22) 55%,transparent);filter:blur(28px);mix-blend-mode:screen;opacity:0;animation:smf-smoke 11s ease-in-out infinite}
+.fx .s1{left:-70vw;top:8%;--x:85vw}
+.fx .s2{right:-70vw;top:30%;--x:-85vw;animation-delay:-4s}
+.fx .s3{left:-70vw;top:52%;--x:75vw;animation-delay:-7.5s}
+@keyframes smf-smoke{0%{transform:translateX(0) scale(.7);opacity:0}30%{opacity:.95}70%{opacity:.7}100%{transform:translateX(var(--x)) scale(1.35);opacity:0}}
+.fx img{position:absolute;height:auto;opacity:0;animation:smf-fly 7s cubic-bezier(.22,1,.36,1) infinite;filter:drop-shadow(0 18px 24px rgba(0,0,0,.55))}
+.fx .f1{width:150px;left:56%;top:14%;--fx:-70vw;--fy:-10vh;--r:-18deg}
+.fx .f2{width:190px;left:80%;top:40%;--fx:45vw;--fy:-18vh;--r:14deg;scale:-1 1;animation-delay:-1.8s}
+.fx .f3{width:110px;left:45%;top:11%;--fx:10vw;--fy:-50vh;--r:28deg;animation-delay:-3.6s}
+.fx .f4{width:130px;left:86%;top:68%;--fx:40vw;--fy:30vh;--r:-30deg;animation-delay:-5.2s}
+@keyframes smf-fly{0%{transform:translate(var(--fx),var(--fy)) rotate(-220deg);opacity:0}8%{opacity:1}35%{transform:translate(0,0) rotate(var(--r));opacity:1}70%{transform:translate(0,-18px) rotate(var(--r));opacity:1}100%{transform:translate(0,45vh) rotate(60deg);opacity:0}}
+@media (max-width:760px){.fx img{scale:.6}}
+@media (prefers-reduced-motion:reduce){.fx{display:none}}
+</style>
+<style>
+@media (min-width:761px){.hero .poster-wrap{max-width:none;width:100%;align-self:end;justify-self:end;margin-bottom:-64px}
+.hero .walker{width:auto;height:min(84vh,820px);max-width:100%;object-fit:contain;object-position:bottom;margin-left:auto;position:relative;z-index:1}}
+.hero .poster-wrap{position:relative}
+.hero .poster-wrap::before{content:"";position:absolute;inset:-8% -6% 0;background:radial-gradient(52% 55% at 52% 45%,rgba(8,4,8,.88),rgba(8,4,8,.55) 55%,transparent 75%);z-index:0}
+.hero .walker{position:relative;z-index:1;filter:drop-shadow(0 0 3px rgba(255,235,235,.55)) drop-shadow(0 0 28px rgba(255,200,200,.35)) drop-shadow(0 30px 30px rgba(0,0,0,.7))}
+</style>
+<style>
+@media (max-width:760px){
+.hero .poster-wrap{display:block!important;position:relative;max-width:100%;width:100%;order:2}
+.hero .walker{width:100%;max-width:360px;margin:0 auto;display:block}
+.hero h1 .hero-logo{width:min(330px,88%)}
+}
+</style>
 </head><body>
 <div class="progress" aria-hidden="true"></div>
 <header class="top">
@@ -214,12 +267,14 @@ footer{border-top-color:rgba(255,255,255,.08)}
   </div>
 </header>
 <section id="top" class="hero">
-  <video class="bgv" autoplay muted loop playsinline preload="metadata" poster="noche-poster.jpg" aria-hidden="true"><source src="noche-loop.mp4" type="video/mp4"></video>
+  <img class="bgv" src="fondo-tacones.jpg" alt="" aria-hidden="true">
   <div class="veil" aria-hidden="true"></div>
+  <div class="fx" aria-hidden="true"><i class="s1"></i><i class="s2"></i><i class="s3"></i><img class="f1" src="tacon.webp" alt=""><img class="f2" src="tacon.webp" alt=""><img class="f3" src="tacon.webp" alt=""><img class="f4" src="tacon.webp" alt=""></div>
+  <div class="rain" aria-hidden="true"><img src="tacon.webp" alt="" style="left:92%;width:42px;animation-duration:7.4s;animation-delay:-0.4s;--r0:28deg;--r1:-172deg;opacity:0.80"><img src="tacon.webp" alt="" style="left:57%;width:45px;animation-duration:10.5s;animation-delay:-2.2s;--r0:-29deg;--r1:2deg;opacity:0.82;scale:-1 1"><img src="tacon.webp" alt="" style="left:8%;width:48px;animation-duration:5.5s;animation-delay:-2.4s;--r0:32deg;--r1:-157deg;opacity:0.85"><img src="tacon.webp" alt="" style="left:62%;width:36px;animation-duration:8.5s;animation-delay:-0.5s;--r0:34deg;--r1:-17deg;opacity:0.75;scale:-1 1"><img src="tacon.webp" alt="" style="left:95%;width:25px;animation-duration:5.3s;animation-delay:-4.5s;--r0:-3deg;--r1:-6deg;opacity:0.66"><img src="tacon.webp" alt="" style="left:53%;width:31px;animation-duration:8.4s;animation-delay:-4.7s;--r0:-17deg;--r1:-168deg;opacity:0.71;scale:-1 1"><img src="tacon.webp" alt="" style="left:62%;width:58px;animation-duration:7.2s;animation-delay:-4.0s;--r0:-32deg;--r1:68deg;opacity:0.93"><img src="tacon.webp" alt="" style="left:60%;width:25px;animation-duration:8.0s;animation-delay:-4.2s;--r0:0deg;--r1:18deg;opacity:0.66;scale:-1 1"><img src="tacon.webp" alt="" style="left:36%;width:51px;animation-duration:6.5s;animation-delay:-1.2s;--r0:-9deg;--r1:-179deg;opacity:0.88"><img src="tacon.webp" alt="" style="left:30%;width:58px;animation-duration:8.0s;animation-delay:-2.7s;--r0:17deg;--r1:-73deg;opacity:0.93;scale:-1 1"><img src="tacon.webp" alt="" style="left:12%;width:26px;animation-duration:7.5s;animation-delay:-5.7s;--r0:-21deg;--r1:30deg;opacity:0.67"><img src="tacon.webp" alt="" style="left:5%;width:48px;animation-duration:9.0s;animation-delay:-6.9s;--r0:33deg;--r1:184deg;opacity:0.85;scale:-1 1"><img src="tacon.webp" alt="" style="left:34%;width:42px;animation-duration:7.1s;animation-delay:-3.5s;--r0:18deg;--r1:-185deg;opacity:0.80"><img src="tacon.webp" alt="" style="left:92%;width:27px;animation-duration:7.8s;animation-delay:-5.2s;--r0:-33deg;--r1:154deg;opacity:0.68;scale:-1 1"><img src="tacon.webp" alt="" style="left:63%;width:41px;animation-duration:11.0s;animation-delay:-9.0s;--r0:-4deg;--r1:146deg;opacity:0.79"><img src="tacon.webp" alt="" style="left:86%;width:46px;animation-duration:7.1s;animation-delay:-6.7s;--r0:5deg;--r1:-134deg;opacity:0.83;scale:-1 1"><img src="tacon.webp" alt="" style="left:48%;width:29px;animation-duration:6.3s;animation-delay:-1.8s;--r0:-9deg;--r1:-17deg;opacity:0.69"><img src="tacon.webp" alt="" style="left:89%;width:47px;animation-duration:8.0s;animation-delay:-1.3s;--r0:11deg;--r1:61deg;opacity:0.84;scale:-1 1"></div>
   <div class="wrap">
     <div>
       <p class="kicker"><span class="dot"></span>She Moves First · Amsterdam</p>
-      <h1>January<br><em>Edition</em></h1>
+      <h1><img class="hero-logo" src="logo-smf.png" alt="She Moves First"></h1>
       <p class="datebig">Saturday <span>23.01.2027</span> · Leidseplein 19</p>
       <p class="tag"><strong>Ladies free all night.</strong> Afro house, Latin house and tech house in one night.</p>
       <div class="hero-meta">
@@ -230,11 +285,12 @@ footer{border-top-color:rgba(255,255,255,.08)}
       </div>
       
       <div class="cta">
+        <a class="btn btn--ghost" href="flyer-23-01-2027-rojo.jpg" target="_blank" rel="noopener">See the flyer</a>
         <a class="btn" href="https://www.instagram.com/shemovesfirst/" target="_blank" rel="noopener">Follow @shemovesfirst</a>
       </div>
     </div>
     <div class="poster-wrap">
-      <a href="flyer-23-01-2027.jpg" target="_blank" rel="noopener"><img class="poster" src="flyer-23-01-2027.jpg" width="1122" height="1402" alt="She Moves First · 23.01.2027 · Basement Amsterdam · Ladies free all night" fetchpriority="high"></a>
+      <img class="walker" src="chica-globos.webp" width="1104" height="1401" alt="">
     </div>
   </div>
   <span class="scrollcue" aria-hidden="true"></span>
@@ -278,7 +334,7 @@ footer{border-top-color:rgba(255,255,255,.08)}
   </div>
 </section>
 <section class="section" id="noche">
-  <video class="bgv" autoplay muted loop playsinline preload="metadata" poster="promo-poster.jpg" aria-hidden="true"><source src="promo-20s.mp4" type="video/mp4"></video>
+  <video class="bgv" autoplay muted loop playsinline preload="metadata" poster="noche-hd-poster.jpg" aria-hidden="true"><source src="noche-hd.mp4" type="video/mp4"></video>
   <div class="wrap">
     <p class="eyebrow">The night</p>
     <h2>Percussion <em>up front</em></h2>
